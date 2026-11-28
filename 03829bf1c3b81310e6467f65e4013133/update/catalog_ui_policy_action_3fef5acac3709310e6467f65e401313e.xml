@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Submit a Campus Request">a4ae9735c3f81310e6467f65e40131ad</catalog_item>
+        <catalog_variable>IO:ce3d5a86c3709310e6467f65e4013164</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 08:57:08</sys_created_on>
+        <sys_id>3fef5acac3709310e6467f65e401313e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>department_hostel</sys_name>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_3fef5acac3709310e6467f65e401313e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 08:57:08</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Show Department/Hostel for IT and Hostel">36aeda0ac3709310e6467f65e4013176</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>department_hostel</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=3fef5acac3709310e6467f65e401313e"/>
+</record_update>

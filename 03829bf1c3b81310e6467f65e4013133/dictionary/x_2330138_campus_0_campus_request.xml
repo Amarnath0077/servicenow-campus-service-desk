@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="282b9bf1c3f81310e6467f65e40131ed" extends="task" label="Campus Request" max_length="40" name="x_2330138_campus_0_campus_request" type="collection">
+        <element choice="2" label="Category" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="IT support" sequence="0" value="it_support"/>
+                <element inactive_on_update="false" label="Hostel Maintenance" sequence="1" value="hostel_maintenance"/>
+                <element inactive_on_update="false" label="Placement Cell" sequence="2" value="placement_cell"/>
+                <element inactive_on_update="false" label="Other" sequence="3" value="other"/>
+            </choice>
+        </element>
+        <element label="AI Summary" max_length="500" name="ai_summary" type="string"/>
+        <element label="AI Suggested Priority" max_length="40" name="ai_suggested_priority" type="string"/>
+        <element label="Department / Hostel" max_length="100" name="department_hostel" type="string"/>
+        <element label="Requester" max_length="32" name="requester" reference="imp_user" type="reference"/>
+        <element label="AI Suggested Priority" max_length="40" name="ai_suggested_priorit0" type="boolean"/>
+    </element>
+</database>

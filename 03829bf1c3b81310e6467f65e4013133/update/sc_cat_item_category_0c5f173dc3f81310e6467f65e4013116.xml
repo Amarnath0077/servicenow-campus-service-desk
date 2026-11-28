@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Submit a Campus Request">a4ae9735c3f81310e6467f65e40131ad</sc_cat_item>
+        <sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-27 18:55:34</sys_created_on>
+        <sys_id>0c5f173dc3f81310e6467f65e4013116</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Submit a Campus Request</sys_name>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name>sc_cat_item_category_0c5f173dc3f81310e6467f65e4013116</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-27 18:55:34</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

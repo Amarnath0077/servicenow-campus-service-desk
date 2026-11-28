@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>300</order>
+        <published_ref/>
+        <question display_value="Category">eed26331c33c1310e6467f65e401315c</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-27 19:15:13</sys_created_on>
+        <sys_id>f7c3a735c33c1310e6467f65e40131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Placement Cell</sys_name>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name>question_choice_f7c3a735c33c1310e6467f65e40131d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-27 19:15:13</sys_updated_on>
+        <text>Placement Cell</text>
+        <value>placement_cell</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=f7c3a735c33c1310e6467f65e40131d4"/>
+</record_update>

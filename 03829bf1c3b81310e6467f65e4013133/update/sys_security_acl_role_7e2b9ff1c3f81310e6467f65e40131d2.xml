@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-27 18:37:28</sys_created_on>
+        <sys_id>7e2b9ff1c3f81310e6467f65e40131d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2330138_campus_0_campus_request.x_2330138_campus_0.admin</sys_name>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_security_acl display_value="x_2330138_campus_0_campus_request">3a2b9ff1c3f81310e6467f65e40131bd</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_7e2b9ff1c3f81310e6467f65e40131d2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-27 18:37:28</sys_updated_on>
+        <sys_user_role display_value="x_2330138_campus_0.admin" name="x_2330138_campus_0.admin">db829bf1c3b81310e6467f65e4013161</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
