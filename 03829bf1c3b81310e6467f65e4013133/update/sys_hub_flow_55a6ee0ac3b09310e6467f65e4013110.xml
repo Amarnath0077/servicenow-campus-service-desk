@@ -1,0 +1,1474 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=6142000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>campus_request_ai_triage_amp_routing</internal_name>
+        <label_cache>[{"name":"trigger.current.category","label":"Trigger - Record Created➛Campus Request Record➛Category","reference":"","reference_display":"Category","type":"choice","base_type":"choice","parent_table_name":"x_2330138_campus_0_campus_request","column_name":"category","usedInstances":{"67acf519-2261-4960-b85a-b15e8df5e029":["condition"],"90aeb111-7b45-4e84-a83e-bc761c5637c8":["category_text-0"]}},{"name":"trigger.current","label":"Trigger - Record Created➛Campus Request Record","reference":"x_2330138_campus_0_campus_request","reference_display":"Campus Request","type":"reference","base_type":"reference","usedInstances":{"90aeb111-7b45-4e84-a83e-bc761c5637c8":["category_text-0"],"f795a96a-e72a-4765-bd1f-ad06691b6be3":["record"],"8769dfdf-0d2d-4bd2-98f1-5bf8b4da69ce":["record"],"85e0b53f-1e98-4cd0-9dec-64ca18b2e71a":["record"],"baecddfa-719e-46c7-8572-d18ed2d66123":["record"],"0d677f40-7caa-43ee-9ac7-797560195c80":["record"]},"attributes":{}},{"name":"trigger.run_start_date_time","label":"Trigger - Record Created➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"flow_variable.category_text","label":"Flow Variables➛Category Text","type":"string","base_type":"string","usedInstances":{"f17e225b-222d-41b4-8868-5a0b9f8c3cbe":["condition"],"655ff1bb-973f-49fb-8025-2be9f8c5792a":["condition"],"43fcda05-d965-417d-92e6-d844c8988e57":["condition"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"70031cd8-52f8-4dc8-a646-c74314ec005f"}},{"name":"trigger.current.short_description","label":"Trigger - Record Created➛Campus Request Record➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"x_2330138_campus_0_campus_request","column_name":"short_description","usedInstances":{"ebfd6916-9568-45e0-9cb9-25fde202fa7c":["short_description"]}},{"name":"trigger.current.description","label":"Trigger - Record Created➛Campus Request Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_2330138_campus_0_campus_request","column_name":"description","usedInstances":{"ebfd6916-9568-45e0-9cb9-25fde202fa7c":["description"]}},{"name":"ebfd6916-9568-45e0-9cb9-25fde202fa7c.ai_summary","label":"8 - Analyze Campus Request with Gemini➛AI Summary","type":"string","base_type":"string","usedInstances":{"0d677f40-7caa-43ee-9ac7-797560195c80":["ai_summary"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"3d27c973-3ba4-41d5-bfd4-f67438450ad2"}},{"name":"ebfd6916-9568-45e0-9cb9-25fde202fa7c.ai_priority","label":"8 - Analyze Campus Request with Gemini➛AI Priority","type":"string","base_type":"string","usedInstances":{"0d677f40-7caa-43ee-9ac7-797560195c80":["ai_suggested_priority"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"b931c057-1220-4c46-ba10-a28be5260265"}}]</label_cache>
+        <master_snapshot>7995b686c3349310e6467f65e40131ad</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Campus Request AI Triage &amp; Routing</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>291e3a86c3749310e6467f65e401319d</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:26:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>55a6ee0ac3b09310e6467f65e4013110</sys_id>
+        <sys_mod_count>55</sys_mod_count>
+        <sys_name>Campus Request AI Triage &amp; Routing</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name>sys_hub_flow_55a6ee0ac3b09310e6467f65e4013110</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:54</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>0a1e7a86c3749310e6467f65e4013165</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_variable_value action="delete_multiple" query="document_key=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2330138_campus_0_campus_request">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 11:08:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>291e3a86c3749310e6467f65e401319d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:53</sys_updated_on>
+        <table>x_2330138_campus_0_campus_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>55a6ee0ac3b09310e6467f65e4013110</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 11:08:53</sys_created_on>
+        <sys_id>251e3a86c3749310e6467f65e401319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:53</sys_updated_on>
+        <trigger display_value="">291e3a86c3749310e6467f65e401319d</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN251e3a86c3749310e6467f65e401319e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN99a6ee0ac3b09310e6467f65e4013115"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>55a6ee0ac3b09310e6467f65e4013110</id>
+        <name>Campus Request AI Triage &amp; Routing</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:26:28</sys_created_on>
+        <sys_id>99a6ee0ac3b09310e6467f65e4013115</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 09:26:28</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=99a6ee0ac3b09310e6467f65e4013115"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN46d66a4ac3b09310e6467f65e4013131,75d62a4ac3b09310e6467f65e40131d8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</model>
+        <model_id>55a6ee0ac3b09310e6467f65e4013110</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_55a6ee0ac3b09310e6467f65e4013110</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:27:20</sys_created_on>
+        <sys_id>46d66a4ac3b09310e6467f65e4013131</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=46d66a4ac3b09310e6467f65e4013131"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</model>
+        <model_id>55a6ee0ac3b09310e6467f65e4013110</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_55a6ee0ac3b09310e6467f65e4013110</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:27:19</sys_created_on>
+        <sys_id>75d62a4ac3b09310e6467f65e40131d8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=75d62a4ac3b09310e6467f65e40131d8"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT INa9d6a64ac3b09310e6467f65e40131f5"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:27:18</sys_created_on>
+        <sys_id>a9d6a64ac3b09310e6467f65e40131f5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:43:28</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygcU6NssMNpKs1MtMLsPVTdyEhusNTaTOGmZUf/7XucDQj4olDBLn9rYiX3u8bnnXvPwQ2fIxUy/1efIZVjv6JRLHHDE5ps1hmGphh2OVmpuhbiPpAg2+q0MItzRSSBWc7xaMyThZYJYCIMi8HGg35odPUYswrNNeOfDSvB9sky2pp5Nw/OzY9m2YdoDx0OrdRQ6Rv5PgL9FOJTwrk9D2GXzV/bJKJnXptt5b0mZH2Cu3z48dvQ1CmArqWD8KE1RhcUjHhpa2PBs07Ysw7AGXdO9sV3T8m2EDQMWLPNSwi5r6NkFjp8l5j72t5xUmAsw8u8522zfWALxKUsr9BzS77D6wFDvEQzYPZzObR+djJB02FsK6uH7taSCpyMpznRSsGjFv6T4FZWYoIjJnEoYiUJYD68VZAUiQ0RmS/E0zTf8RHkSXTbJhIfY9glJGVA3kjhUhBPKgHon5SYUUZCgn05G99Ox8/fH+ej3ydSZTmbz6d1oPhnrL0lczrdIrZgizLA4aTgv2/P/RDFTB8ijlQtoOnroBXQtP3qSxrkCXzo7VY8E92nCSkXZXj4V7is7j/6QtA2jUdxeYcdc4P9M/qxKOB08Tbc3Nwj5GDXo1iUF3RYjr4Ema0goRndIwdnIMRLuGsb/JOLMoN6q4SfEZehI4SDfdwosQcrDwipE4WM23u0H43SxANlTvo5k+Kqo09heXlVwEHH4wNmeR1XHCW1b/j5T8MPbB8jCmTLHhPQPYEkkpyrDTz5nG0wjrgmueVEAHEkNjlnLN9MSkEoa5G6FFhnRsDDDnixog3wNi09/0DCkfFEIpglL8kIVDNsUEeWWew6GxzZTvHokcSmeUqqfnOemSYiLiWX0VZabhu0S0+gbPUR82zA8q5DnVTCNKGVJMBfJ99OyPUykyo44/TLFGXijmCtHSTnez4OcBCWRzFRG7UAzW4JmKWglc7RPcsetLNPh8b46D4XWcmeA/BjBF34e4zGV/wh/JEw8ge+e741EBHgRiIj7ZVNSW2gU/u69cRlXdJH372EUuze0X7JD/fXaHHJ3KLmsEd+04I02Md0h7mIDLBGuDYbbGw5dD1mE9G/62DJL3riDUYvtXXjiK8ce1+mmyR9rhRzX6f8EZzwDYMUlTwZ4vj9mwqx1x3Tuffjg0xJzB6AGDqPJrbhkhwtGfZzPtZvtla3jXX6fm/FkMPR6Zr/v9eHGAxlPuthFZtfqoWH/xh70ShlfgXIIpqxh5qfcg8JNmABpcIOv6dR1XewvKdsQS6nK0dk1PPkcpfsVyqc6IS3xFxFoil3tbveiNsNQDJOL8aVqupDLSjUHJL/B+B4S1Rl+EfxDDboLXsQ43BSOIa4B2bX1HiVFxfuHcPbtDHcHvSGx6/2IDOv8aAemGebV9yJHSiFuFFVdU3JsYsa1+d3YRbwht0oyKbYXB/qftkgxWyfFuhwp9tk9V56LjVfSt4B9R/UuaUJaK3qCY0eQWtumRMt+msS+5m40ucTALYMuG3bWFIwL1pW0e65UPRjWsubnYgVNnUmZlLHQYEILfgotl6lqJd20e7fGfh/1enZDpz0s363rAL2C9+pr3MkSiesUd7DQnbZuec3aUldIqH1FHFnEWo26vpKdF3VtLXst6vOr1KFfBmpQXGn9efwPpNjcuegfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN0ef77e82c3349310e6467f65e4013125,1315f646c3349310e6467f65e401319c,5f723202c3349310e6467f65e4013151,69fc364ec3349310e6467f65e40131c9,c15d7246c3749310e6467f65e4013118"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>655ff1bb-973f-49fb-8025-2be9f8c5792a</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:42:09</sys_created_on>
+        <sys_id>0ef77e82c3349310e6467f65e4013125</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:33:47</sys_updated_on>
+        <ui_id>baecddfa-719e-46c7-8572-d18ed2d66123</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZXUJZS+ISq0K3GRYMULRZFrT1pLzgVfgG7Vf9+J46QVILY8IC3aPMVzsc8Zzxnfb4gUZErGIOLkJEk5TSgdxfFoMk4WKV0kI0EZQEIiUrICMFIDr7TA9RNTrjFsNlbL5RL0kDutobTbLXqFNLVi67sQhBa+kkqgn0zvHyJSM437WdBkunnlOhSQYgtQGHrTIXqN0K7rZi0q7grElcnOeBEyZ8Ez+DlDDyY1cJI4IvBioRSAQHKmDESkYKVgttJrMrXaoUEDE9elWvcRK1nalugKVN3+FezFyN+IYRw3GTkgRx7K0S+zUKrWnM+YZbd4BrdO95WrJAfTVkdAzpyyZ/u2NuC6trIq2xTLFqrLrpQryqu2NqTfYO9mnEEQUDeMGw4twfx2VT3fdCDPZemLE8iqijPVr5jFDlg428DZEFDgq12wupblMqt19SR9MkIphkuFi2Guqmc808hlOWS8wT3E+rLhOdpn3nzHtGxIXOI2mLyNiFmbM8WM2VHBGmaPrkHSEgsUMl8FX4LM90STzLWs7Ske9QQB+DYKzb84+qjX+Mmutfb23AngJRtRGid0knFW1M5kcfej4dGBsW/lcOb9g5ve/zlxHAC4E8cv3wjvEwj6eGO72M8dXLWOoI6jL1DH5DupIxD69vL4myji0YcDeK+nvA7MniAQBCL0LJe6cvXcxTEVm3mngjmZzsmPylhQg0uGnQElwyLOSTRv9/ABFFJ6nE5GnNLxCU1iSMfpcZ4ewRi1lhxzH46kcawfGP/Ou/QvQ/3cTDjgvrqZcC5BCfPOBXYDAQrkbiFrL/TVUAjOwV1w9s/mF0yGJI39943mw3/zej78AY/+ZiM8CgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0ef77e82c3349310e6467f65e4013125"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>43fcda05-d965-417d-92e6-d844c8988e57</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:29:40</sys_created_on>
+        <sys_id>1315f646c3349310e6467f65e401319c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:33:47</sys_updated_on>
+        <ui_id>85e0b53f-1e98-4cd0-9dec-64ca18b2e71a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZXUobR9W7VCWomFFax4oShy7UlrybngC9Ct+u87cZxQAWLLA9KizVM8F/uc8Zzx7Y5IQWYkBREn02TMaULpKI5HkzRZjekqGQnKABISkZIVgJEaeKUFrh+Yco1ht7Nartegh9xpDaXd79ErpKkV296EILTwjVQC/WR2exeRmmncz4Ims90L17GAFFuBwtCrDtFLhHZbN2tRcVcgrkx2xvOQuQiewfcFejCpgZPEEYEnC6UABJIzZSAiBSsFs5XekpnVDg0amLgs1baP2MjStkQ3oOr2r2BPRv5GDGncZOSAHHkoR7/MQqlac75gll3jGdw63VeukhxMWx0BOXPKzg9tbcBlbWVVtimWrVSXXSlXlBdtbUi/wcHNOIMgoG4YNxxagvn1pnq86kCeydIXJ5BVFWeqXzGLHbBytoGzI6DAV7tgdS3LdVbr6kH6ZIRSDNcKF8NcVY94ppHrcsh4g3uI9WXDM7QvvPmGadmQ+IHbYPI+ImZr5ooZ80wFa5jduwZJSyxQyHwVfAky3xNNMteytt/wqAcIwPdRaP7VyXu9xqfPrXWw57MAnrIRpXFCJxlnRe1MFnc/Gu4dGPtaDnPvH1z1/o+J4wjAnTh++UZ4m0DQxyvb+WHu4KJ1BHWcfII6Jl9JHYHQl5fH30QRj94dwAc95XVgDgSBIBChZ7nWlauXLo6p2C07FSzJbEl+KsZ9JQZzUGpJomWb7518MqGnkI44pemUJjGM0/FpPj6BFHWWiKkPR8I40o+Mf+NN+ldhfmwWHHFP3Sw4k6CEeePiukEABfK2kLUX+WIYBOfgJjj75/ITJkIyjv33hebCf/Nq3v0BWGafGDQKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1315f646c3349310e6467f65e401319c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:18:12</sys_created_on>
+        <sys_id>5f723202c3349310e6467f65e4013151</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:33:47</sys_updated_on>
+        <ui_id>f795a96a-e72a-4765-bd1f-ad06691b6be3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZVLW9q+ISokJBYkQLxQFDnOpLXkJMYXoFv133fiOGkFiC0PSIs2T/Fc7HPGc8YPW8JzMicjyMNoFk1YEiVJHIbxdBRlkySL4jyhABEJSEVLwEgFrFY5rp+psI1huzWKr1aghswqBZXZ7dCbcy0F3dz7ILSwNRc5+sn84TEgkircz4Ai8+0b17GABM1AYOhNh+gtQrORzTqvmS0RV8o746XPXHjP4GKBHkxq4ERhQODVQJUDAimo0BCQklY5NbXakLlRFg0KaH5diU0fseaVaYmuQcj2r6Svmv9GDKOwySgAOTJfjn6Z+lK15mJBDb3FM5ixqq9czRnotjo5FNQKc3ZoawOupeF11aYYmokuuxa2rK7a2pB+g4ObsRpBgGwYNxxagsXtun656UCe88oVx5MVNaOiX1GDHZBZ08DZEhDgql1SKXm1SqWqn7lLRijlcCVwMSxE/YJnar6qhpQ1uIdYXzo8R/vCme+p4g2JX7gNJu8Cojf6TFCt91SwhumTbZC0xDyF1FXBlSB1PdEkM8WlOcWjnsED3wW++bPxZ73GZvvWOthzL4DXNE6SMEqmKaOltDoNux8FTxa0eS+HM+cf3PT+r4njCMCdOO5cI3xMwOvjne3yMHdw1Tq8OsbfoI7pT1KHJ/Tj5fE3UYTxpwP4oKecDvSBIBAEInQsV6q2cmnDMMm3y04FSzJfdhK4uBvcWilrZZYkWLZbOH88GydFPI1ZkoxmSRTCZDQ5KSZjGKHUopPMhSNnnOpHxn/wLP3DSL82EY64rW4inHMQuf7g+rpxACVSN5C21/lmJHjn4N47+0fzG+ZCNAnd94Omw3/zdj7+AewOVFo6CgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5f723202c3349310e6467f65e4013151"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Analyze Campus Request with Gemini">285b7642c3749310e6467f65e4013125</action_type>
+        <action_type_parent display_value="Analyze Campus Request with Gemini">4329364ac3349310e6467f65e4013157</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>285b7642c3749310e6467f65e4013125</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 11:03:58</sys_created_on>
+        <sys_id>69fc364ec3349310e6467f65e40131c9</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:33:47</sys_updated_on>
+        <ui_id>ebfd6916-9568-45e0-9cb9-25fde202fa7c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TyW7bMBT8lYJnSZAsWYtvRYwABdoG6JJLEAhP1JNNgKIUikriGv73Pmqx26QInLanojfyrTNDzs2eiZKtGEbLIomjBQ+TKAsDH+MoTqp4iZEfhMGiYA5TUCNVdttGm7zEjmvRGtEoSt2D7G1uvzdabDaoPd5rjcp4z6oPB6ovRddK2F2/so1vhSwpz1Y3tw5rQRMig5qt9k9S51KSUKCk0s923Zv1T5xeoGt27ZAi1Goz3d/Po+Zgo0sLLXAYPhpUJRKmCmSHDqtBlWAavTtGNEJ5peQpsBXK0DSas0XZjqcaHjvxjTanvu/bngqJMccxe7zmk7pjuFqDAQLVc9PrqZRvG8GxG7UqsYJemosfY2PB1ch3aDFQyLm7kX2tPo7ysOOA+TEp0ncEAltL2rKYKFWk8sOnGeWlUIM+U1I2HOTxBoZULHpj8exZL748EXyMPJMcJda0Ma+hbSmSt7q5F8MWAl17G0kXr5LNg31PsVEecMvQo8cA75Li6yF8DVpYuh9oDDXbdV+VuOvxnf1WkCwrPypit6iWiRsVQehmfshdTKK0KJOsjMKYHRzW7boLCV13EopeKL/rLc1RtkmgfNTYtgx/7C2BusdJi4MzGTT0X/rNYXT6seda89Wm/DM7nkFgtuMvjfj7Flz8t+C/ZcE0gwDiKnNjPwY38gHdjBepG3MMF2m6RA7JX7Tg7XdUEbEjJQcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=69fc364ec3349310e6467f65e40131c9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 11:05:34</sys_created_on>
+        <sys_id>c15d7246c3749310e6467f65e4013118</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:33:47</sys_updated_on>
+        <ui_id>0d677f40-7caa-43ee-9ac7-797560195c80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K5XPbeQkbbftbUWFtBILEqy4sGzk2JPWkvOBP4Bu1P++k8RJK0AsHJAWbU7xjGf85nne+KYmUpAVmYKg4TKc8ziM44jSaDEN03mchpGIGUBIxqRgOeBODbzUAtf3TLnGUNdWy80GdMCd1lDY/R69QppKsd2134QWvpVKoJ+sbm7HpGIa81nQZFU/cb0VkGIpKNx62SN6itDuqmYtSu5yxJXI3njmI9feM/q2Rg8GNXBCOibwaKEQgEAypgyMSc4KwWypd2RltUODBiYuCrUbdmxlYbtCt6Cq7i9nj0b+RgxT2kRkgDVyT8ewTDxVnTlbM8uu8AxunR6YKyUH07EjIGNO2ZNjW7fhorKyLLoQy1LVR5fK5cV5xw0ZEhzdjDMIAqqm4qaGrsDsals+XPYgT2XRkuOLVSVnalgxix2QOtvAqQkoaNnOWVXJYpNUuryXbTBCyYONwkWQqfIBzzRyUwSMN7gD5JcFp2hft+ZrpmVTxHdMg8H7MTE7c6KYMYdSkMPkzjVIusJ8CUnLQktB0vZEE8y1rOxXPOoePPD92Dd/Onut1/jy0FpHOQ8CeEyiOKZhvEg4yytnEtr/aLhzYOxzOZy0/tHl4H+fON4AuBfHj7YRXi7A6+OZ7ew4dnTeObw6Zh+gjsVnUocv6NPL42+ioNGrA/iop1odmCNBMJkYl+dM7346SmNR15BmYo7JJsvZfDGZzoBOljxdTqJZJiCiUca+8OAQtt//ahf4qhgLAjmSpZb23en6uJdepH8T5PvmwBvuqJ8DpxKUMC9cWj8EIEd2LCTdJT4ZBN45uvbO4an8gGkQzmn7faKZ8N+8mLd/AIfmy70wCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c15d7246c3749310e6467f65e4013118"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN4ed47e06c3349310e6467f65e4013136,8781fa46c3f09310e6467f65e40131f5,b004f6c2c3349310e6467f65e401316e,c07f6a8ac3f09310e6467f65e4013109,c47f6a8ac3f09310e6467f65e401310a,d6c1fa8ec3f09310e6467f65e40131cd"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e1957686c3349310e6467f65e40131dd</block>
+        <comment/>
+        <connected_to>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:28:30</sys_created_on>
+        <sys_id>4ed47e06c3349310e6467f65e4013136</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:50</sys_updated_on>
+        <ui_id>43fcda05-d965-417d-92e6-d844c8988e57</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UwW7bMAz9lcBnw7CdtdhyKzoUGLCtQ1v0shUCLdGJMFnSJDlpFuTfR1l2GmzphvWw027mo0i+Rz54l5k+2D74O3PhvVzqbPH5Ic+kjhh97zINHWaLjBstZJBGswHIszWoPiZuqAHOPing2KEOs0tUitJCeqtge//7V3wllXA4TrXgqHdAly12P6XC1iJT0KCiZrfBSb2kcikoaktoqze84vP6fF6XZf36VdWcz5uqFnNAqOndVHg5iZi9H5D8WXVxHuF+mmSciLSqMs/wMaAWSKNbUB7zrAMtIBi3PSAOQVxr9QSspA7UjhqtUNn01cGjl99pSn12FktaJLUcU/IQsnGRCeYrIzle20g1IQEaNdZwo/pOf0yK4gmwhV6F6QSE9J76oY30I5+RXHu7MpubaeCV1IPUMakMB3WIINBCGjqljydCNRyTdWAtrYlZZ9ZyKCYuXbFUFBStMhsaGr1VAI/EC9oWFFeEvx3ge3AyqvhAbag40WzAS84GH1K74EjCflgL+9ZHQkngKIWlbdADz5204YLmrHFkvc9/NfGRf3e7geF6JFFwCLikY7JAh97vv/RlORd2Mi7jJ+39sib/wP3VKfef8P3zlq//YPl4mr92fFmW/y1/bHnpWbLuqG0Y/mLHP0R7pwk+OUggl56I3EXs3fR3j4ktWUHyY2hj3Nco4Qnb/wCDexclJwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">61957686c3349310e6467f65e40131d2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <flow_variables_assigned>category_text</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:14:06</sys_created_on>
+        <sys_id>8781fa46c3f09310e6467f65e40131f5</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:49</sys_updated_on>
+        <ui_id>90aeb111-7b45-4e84-a83e-bc761c5637c8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V22obMRD9laJne9F2favfQkMg0DbQuHkpYZGl2bWIVlJ0seMa/3tH1q5TDIV8gN9WZy7nnNGIPRATg43Br8yN97LVZPn7eUSkThh+H4hmHZAl4SxAa9y+DvAWyIhsmYoJPxyCk20LruDROdChGDKPR0wT0lvF9k8fy+YbqQTCWYRlDrkDOLI8XITC3kKt2BoUNn3EnrrFcinwNBMVbYAzXjX0S1VSmE1m82Y2hQktq7KcYd5Q+LXn/rTKnv5jNZEh7Aca40TSVI4IxkELQNqGKQ8j0jEtWMDaM+KAiQet3oGN1AG7YZ8NKJu/Ovbm5R8kWVBKU00DaJVDjp6PdT/NDPONkRwebJBGZySwtepruFGx0z+yoXQP0LCownAPiESP/cAm/UlQr6553Jjdz4HwTuqT1T6oDGfqfGIBB7KOAXy6nyhXF2PKyLfLSwIFHTLWHbMWkdo6s5UnFhTdFa3CQ9Eos0N1aSELxpPDAufKijvEb0/wE3My2f2ObbA40f3S8jXCfVqCOaVVycViPP3cLMYTwRdjhnsw5vNJVU6AUzptyPE02vo1JlN5SP046jxRTPDcSRtuUMIWeufH57T9mT0/kY/u3fUpXZ/S9SldPCUBXHpUtUoS7of/TgrscYkk/xfaGfeS/Lxjx7+frGd9wQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a9957686c3349310e6467f65e40131da</block>
+        <comment/>
+        <connected_to>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:24:52</sys_created_on>
+        <sys_id>b004f6c2c3349310e6467f65e401316e</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:50</sys_updated_on>
+        <ui_id>655ff1bb-973f-49fb-8025-2be9f8c5792a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UwW7UMBD9lVXOUZRkaQV7q4oqkCiV2qoXqKKJPdlYOLaxnd0u0f474zjZrqClogdO3NbPnnnvzbzskOjem967W33mnFirZPXlPk2EChj9HhIFHSarhGnFhRdaVSOQJhuQfbi4pga4+KCdR7m4BKE8KlAsPOHCGQm7u5dfslZIbnFiN2CJw6NNVsMvV35nsJJQo6SGN94KtaZywenU5NAU71jBluXpsszz8u2boj5d1kXJl4BQ0ru58Hw2s/g0IumzLgMf4W5m0pYHWUWeJvhA+jkSdQPSYZp0oDh4bXcHxCLwKyUfgZZMUztq1KI08VcHD078IJby5CSUNEhuGcbLw7Gahhlh1mrB8MoEqRHxUMuphmnZd+pzdBTWgA300s9rIKR31A9NkB/0TOKam1Zvr2fCC6FGq9Ol1Azk4QSeBlLTOl1YEUrsqFHVgTE0pspYvRFjMWnpsrWkQ9ZIvSXSkLEMWBCe0bQguyD8/QjfgRXBxSW1oeIoswYnWDXmkdp5Sxb241iq730QFA1OVqo4DXrgmBXGnxHPBifV+/T3MB/leBhGhZtJRMbA45qWWXla9H7/tc/zJW/H8JLRP8T89Y3+wVdQPPUVPJH/56NfvhD9sKK/Tn6e5/+jfxx94aoY4cnbSP7q5N+HmEcGFxPEkQlHQm4D9nH+tw8XO4qCYMfQVttvwcIjtv8JxTXo7zcGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a1957686c3349310e6467f65e40131cf</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:04:53</sys_created_on>
+        <sys_id>c07f6a8ac3f09310e6467f65e4013109</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:49</sys_updated_on>
+        <ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6d95b686c3349310e6467f65e401312b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:04:53</sys_created_on>
+        <sys_id>c47f6a8ac3f09310e6467f65e401310a</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:50</sys_updated_on>
+        <ui_id>4fdc74c4-4b15-494c-aad5-016b02f71649</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YbU/jOBD+K6eIj5BL30u/IdhKnA6Qrl2+XFDkxpPWe26cTZwCW/W/3/glaZKW3YUtfNlKVZXM2OOZeR7P2Fk7IpdJLrOpuMgyNo+d0b8Ppw6LlQyf105MluCMnCDIJJF5FgTOqbMiPFfCte+sIM2YiH1n5Dst1/OdU98JxTLh8HQ3+wKhRM1aiSiYp5NwVTzoSV/IiricxHN3IlMWz7WFk5XW+c5mg29LyDIyf+P8TdOhSbiAJTE2xlw8XoGKG9LR+Oricnp9dzuZXkw/T2p++851LGEOqY2PgnsSMeA0iEgIMjODJ0wtc0OSsRLqaWvf952cTZ8T+JvMgKvXkfor7PnKIv6lQGggYv5cjogIz6DUL1gsS1UpNZZLOWsYpRCRnMtA47U7m9c8ulShFioSSkQ1gDQVaWAoUg6Uab4duCQxJVKkL/ktUmoc0rpWZd5TwCGey0Wp7Hrqf4O/GuaY1y2wVvyr2bcWD5r8rG7zVbm/sdG+c/rb30+/VwKgEPjO3nBPJEb+U9l/VRoudNh/THSlOXwycvY5Zl9zuKbboAmNZoNZeHZO+4Oz7vmQng2H1Dsb0n7Yob1hNwLaALzOJFvkiiGhCHRqVNUsxzQKSzEWOCwhlsGSJAkyJ0hSsWJVuLBsuXOOIjdCLAKqwXBNOlyMlLhbjO5JyshMI5C8pazEOef7WC3q8b1iO/d7DUJlgC5y9o0o/8ciXRLDk78md7c4BPsKZVnCyfP9sb0c28uxvRzby7G9HNvLAdtLuGCcphDrew2j2GFQaO83quhWbjb10XgjysKUJVIxaIV6HWUhRIKiAzsWbS35FaM4JCEpmpOQoqAegC5RejsgKEpb4Q8uZjsArrmH4KhX1MZSWHXuB+40vc/ZlenXalm0wMoVNUf5jiNFggrNpcl5HQHZNKY54Yxapw48SYgp0NK3ckeWEkXIO+RjKVAMNKsugCfmCdmUsW+4StdTMyLAkEKbg/I1sIeRAjfBQrhLVCaNRKrtYJWC58v41oShjjGmKN1vM2slV/XzDSryDBeCRIWl/LROR5OFePyn8GTMYp0Bq+QiJLx8IxL7wiyXkBmI0P/ga64GmHWt6cC4rWj6A96Y3vWBtMmKBWusKd1okuam3FY7+0w2DFrmtN+FOd5vx52HBkSmNxUQedGgTXqk3Zu1Om2v5c36LSD40BkMW+Gge16B8JOilG3DWxxrX5gslKJYoigCKusHB3P4cWAeFjO7dauJqm/mEqLqwQHl9SMD6l86LOi6/NZjgvMT9Whf9VBVyjoKsTJHK020tXtP1DWpWWZeapxNFk9x8p9jtWzBZEoHXms4CMNOHxSTe71eZzboeoR2PUppWGHy1r0dfy2DZ0JwIPF7U/hjOllk07S/JBXaD+9pezn0oChj2JgZ2CmETH1MmCrZdfGFWymeET0WVkWPIv1P0X0r2/wPSo+BjCsXAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">25957686c3349310e6467f65e40131d5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:15:09</sys_created_on>
+        <sys_id>d6c1fa8ec3f09310e6467f65e40131cd</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:49</sys_updated_on>
+        <ui_id>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8HPxvijCWveykahsK3QhL5sxVzL14mYLGmSnDQL+e+7suw0bAmlZY97s87Vveecq4P3keqc7pxdqhtr+UpG829PccSlx+h7H0loMZpHTMmaO65k2QNxtAHR+cIDDcDJ3XKy6LRWxlGp5lYL2D1evsHWXNQGBzYNhmY6NNF8/0fJ7TSWAioUNGjhDJcrauc1nZoUmuyaZazIZ0WepvmHq6yaFVWW1wUgFHRvbPw4ip987pH4oivPR7gdmZSpvawsjSN8dihrJOoGhMU4akHW4JTZHRGDUN9L8QKsuXQ0jgatUejw1cKz5b+IJZ9OfUuD5JZhKB6P5bDEALO14gzvtZcaEAeVGHqYEl0rvwZHfv3YQCfcuH5COkvzUHv5Xs8grlms1fZhJLzlsrc6FIViII4ncLSQip7R+idCgS0NKlvQmtZUaqM2vG8mLW2yEnRIGqG2ROozlQDzwhPaFiS3hH/q4Ucw3Lv4QmOoOciswHJW9vmjcc6QhUO/lvJn5wUFg4OVMmyDLlhmuHY3xLPBQfUh/ju8J7nd73uFm0FEwsDhih6zdPTQh8P3Lk0LairtpVi/fcC/SP01TJtplk7Pp/5qdi71Z/J+Oer5K1H3T/LmpKdp+j/qp1HntgyRHbz15O9O+pOPdWCwIUE1Mm5JyNJjd+Pf3Bd2FAXOTqGtMj+8hRfs8BuePkdKFwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN6d30fecac3f09310e6467f65e4013116"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=70031cd8-52f8-4dc8-a646-c74314ec005f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>category_text</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Category Text</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</model>
+        <model_id>55a6ee0ac3b09310e6467f65e4013110</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_55a6ee0ac3b09310e6467f65e4013110</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:08:16</sys_created_on>
+        <sys_id>6d30fecac3f09310e6467f65e4013116</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>category_text</element>
+        <help/>
+        <hint/>
+        <label>Category Text</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_55a6ee0ac3b09310e6467f65e4013110</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:08:16</sys_created_on>
+        <sys_id>b130fecac3f09310e6467f65e401311d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:08:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_55a6ee0ac3b09310e6467f65e4013110</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:27:20</sys_created_on>
+        <sys_id>02d66a4ac3b09310e6467f65e4013145</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 09:27:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_55a6ee0ac3b09310e6467f65e4013110</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:27:20</sys_created_on>
+        <sys_id>ced66a4ac3b09310e6467f65e401312a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 09:27:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_55a6ee0ac3b09310e6467f65e4013110"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>campus_request_ai_triage_amp_routing</internal_name>
+        <label_cache>[{"name":"trigger.current.category","label":"Trigger - Record Created➛Campus Request Record➛Category","reference":"","reference_display":"Category","type":"choice","base_type":"choice","parent_table_name":"x_2330138_campus_0_campus_request","column_name":"category","usedInstances":{"67acf519-2261-4960-b85a-b15e8df5e029":["condition"],"90aeb111-7b45-4e84-a83e-bc761c5637c8":["category_text-0"]}},{"name":"trigger.current","label":"Trigger - Record Created➛Campus Request Record","reference":"x_2330138_campus_0_campus_request","reference_display":"Campus Request","type":"reference","base_type":"reference","usedInstances":{"90aeb111-7b45-4e84-a83e-bc761c5637c8":["category_text-0"],"f795a96a-e72a-4765-bd1f-ad06691b6be3":["record"],"8769dfdf-0d2d-4bd2-98f1-5bf8b4da69ce":["record"],"85e0b53f-1e98-4cd0-9dec-64ca18b2e71a":["record"],"baecddfa-719e-46c7-8572-d18ed2d66123":["record"],"0d677f40-7caa-43ee-9ac7-797560195c80":["record"]},"attributes":{}},{"name":"trigger.run_start_date_time","label":"Trigger - Record Created➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"flow_variable.category_text","label":"Flow Variables➛Category Text","type":"string","base_type":"string","usedInstances":{"f17e225b-222d-41b4-8868-5a0b9f8c3cbe":["condition"],"655ff1bb-973f-49fb-8025-2be9f8c5792a":["condition"],"43fcda05-d965-417d-92e6-d844c8988e57":["condition"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"70031cd8-52f8-4dc8-a646-c74314ec005f"}},{"name":"trigger.current.short_description","label":"Trigger - Record Created➛Campus Request Record➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"x_2330138_campus_0_campus_request","column_name":"short_description","usedInstances":{"ebfd6916-9568-45e0-9cb9-25fde202fa7c":["short_description"]}},{"name":"trigger.current.description","label":"Trigger - Record Created➛Campus Request Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_2330138_campus_0_campus_request","column_name":"description","usedInstances":{"ebfd6916-9568-45e0-9cb9-25fde202fa7c":["description"]}},{"name":"ebfd6916-9568-45e0-9cb9-25fde202fa7c.ai_summary","label":"8 - Analyze Campus Request with Gemini➛AI Summary","type":"string","base_type":"string","usedInstances":{"0d677f40-7caa-43ee-9ac7-797560195c80":["ai_summary"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"3d27c973-3ba4-41d5-bfd4-f67438450ad2"}},{"name":"ebfd6916-9568-45e0-9cb9-25fde202fa7c.ai_priority","label":"8 - Analyze Campus Request with Gemini➛AI Priority","type":"string","base_type":"string","usedInstances":{"0d677f40-7caa-43ee-9ac7-797560195c80":["ai_suggested_priority"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"b931c057-1220-4c46-ba10-a28be5260265"}}]</label_cache>
+        <master>true</master>
+        <name>Campus Request AI Triage &amp; Routing</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Campus Request AI Triage &amp; Routing">55a6ee0ac3b09310e6467f65e4013110</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7995b686c3349310e6467f65e40131ad</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=7995b686c3349310e6467f65e40131ad"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7995b686c3349310e6467f65e40131ad"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=7995b686c3349310e6467f65e40131ad"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=7995b686c3349310e6467f65e40131ad^sys_idNOT IN3995b686c3349310e6467f65e40131af"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>7995b686c3349310e6467f65e40131ad</id>
+        <name>Campus Request AI Triage &amp; Routing</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>3995b686c3349310e6467f65e40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=3995b686c3349310e6467f65e40131af"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=7995b686c3349310e6467f65e40131ad^sys_idNOT IN7595b686c3349310e6467f65e40131d1,bd95b686c3349310e6467f65e40131b1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</model>
+        <model_id>7995b686c3349310e6467f65e40131ad</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7995b686c3349310e6467f65e40131ad</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>7595b686c3349310e6467f65e40131d1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7595b686c3349310e6467f65e40131d1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</model>
+        <model_id>7995b686c3349310e6467f65e40131ad</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7995b686c3349310e6467f65e40131ad</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>bd95b686c3349310e6467f65e40131b1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bd95b686c3349310e6467f65e40131b1"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=7995b686c3349310e6467f65e40131ad"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7995b686c3349310e6467f65e40131ad"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=7995b686c3349310e6467f65e40131ad^sys_idNOT IN8695f686c3349310e6467f65e401311b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:47</sys_created_on>
+        <sys_id>8695f686c3349310e6467f65e401311b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:43:30</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygcU6NssMNpKs1MtMLsPVTdyEhusNTaTOGmZUf/7XucDQj4olDBLn9rYiX3u8bnnXvPwQ2fIxUy/1efIZVjv6JRLHHDE5ps1hmGphh2OVmpuhbiPpAg2+q0MItzRSSBWc7xaMyThZYJYCIMi8HGg35odPUYswrNNeOfDSvB9sky2pp5Nw/OzY9m2YdoDx0OrdRQ6Rv5PgL9FOJTwrk9D2GXzV/bJKJnXptt5b0mZH2Cu3z48dvQ1CmArqWD8KE1RhcUjHhpa2PBs07Ysw7AGXdO9sV3T8m2EDQMWLPNSwi5r6NkFjp8l5j72t5xUmAsw8u8522zfWALxKUsr9BzS77D6wFDvEQzYPZzObR+djJB02FsK6uH7taSCpyMpznRSsGjFv6T4FZWYoIjJnEoYiUJYD68VZAUiQ0RmS/E0zTf8RHkSXTbJhIfY9glJGVA3kjhUhBPKgHon5SYUUZCgn05G99Ox8/fH+ej3ydSZTmbz6d1oPhnrL0lczrdIrZgizLA4aTgv2/P/RDFTB8ijlQtoOnroBXQtP3qSxrkCXzo7VY8E92nCSkXZXj4V7is7j/6QtA2jUdxeYcdc4P9M/qxKOB08Tbc3Nwj5GDXo1iUF3RYjr4Ema0goRndIwdnIMRLuGsb/JOLMoN6q4SfEZehI4SDfdwosQcrDwipE4WM23u0H43SxANlTvo5k+Kqo09heXlVwEHH4wNmeR1XHCW1b/j5T8MPbB8jCmTLHhPQPYEkkpyrDTz5nG0wjrgmueVEAHEkNjlnLN9MSkEoa5G6FFhnRsDDDnixog3wNi09/0DCkfFEIpglL8kIVDNsUEeWWew6GxzZTvHokcSmeUqqfnOemSYiLiWX0VZabhu0S0+gbPUR82zA8q5DnVTCNKGVJMBfJ99OyPUykyo44/TLFGXijmCtHSTnez4OcBCWRzFRG7UAzW4JmKWglc7RPcsetLNPh8b46D4XWcmeA/BjBF34e4zGV/wh/JEw8ge+e741EBHgRiIj7ZVNSW2gU/u69cRlXdJH372EUuze0X7JD/fXaHHJ3KLmsEd+04I02Md0h7mIDLBGuDYbbGw5dD1mE9G/62DJL3riDUYvtXXjiK8ce1+mmyR9rhRzX6f8EZzwDYMUlTwZ4vj9mwqx1x3Tuffjg0xJzB6AGDqPJrbhkhwtGfZzPtZvtla3jXX6fm/FkMPR6Zr/v9eHGAxlPuthFZtfqoWH/xh70ShlfgXIIpqxh5qfcg8JNmABpcIOv6dR1XewvKdsQS6nK0dk1PPkcpfsVyqc6IS3xFxFoil3tbveiNsNQDJOL8aVqupDLSjUHJL/B+B4S1Rl+EfxDDboLXsQ43BSOIa4B2bX1HiVFxfuHcPbtDHcHvSGx6/2IDOv8aAemGebV9yJHSiFuFFVdU3JsYsa1+d3YRbwht0oyKbYXB/qftkgxWyfFuhwp9tk9V56LjVfSt4B9R/UuaUJaK3qCY0eQWtumRMt+msS+5m40ucTALYMuG3bWFIwL1pW0e65UPRjWsubnYgVNnUmZlLHQYEILfgotl6lqJd20e7fGfh/1enZDpz0s363rAL2C9+pr3MkSiesUd7DQnbZuec3aUldIqH1FHFnEWo26vpKdF3VtLXst6vOr1KFfBmpQXGn9efwPpNjcuegfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=7995b686c3349310e6467f65e40131ad^sys_idNOT IN4295f686c3349310e6467f65e4013119,4e95f686c3349310e6467f65e4013117,5d1e3a86c3749310e6467f65e401310b,b5487acac3349310e6467f65e40131ed,d51e3a86c3749310e6467f65e401310a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>43fcda05-d965-417d-92e6-d844c8988e57</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>4295f686c3349310e6467f65e4013119</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+        <ui_id>85e0b53f-1e98-4cd0-9dec-64ca18b2e71a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZXUobR9W7VCWomFFax4oShy7UlrybngC9Ct+u87cZxQAWLLA9KizVM8F/uc8Zzx7Y5IQWYkBREn02TMaULpKI5HkzRZjekqGQnKABISkZIVgJEaeKUFrh+Yco1ht7Nartegh9xpDaXd79ErpKkV296EILTwjVQC/WR2exeRmmncz4Ims90L17GAFFuBwtCrDtFLhHZbN2tRcVcgrkx2xvOQuQiewfcFejCpgZPEEYEnC6UABJIzZSAiBSsFs5XekpnVDg0amLgs1baP2MjStkQ3oOr2r2BPRv5GDGncZOSAHHkoR7/MQqlac75gll3jGdw63VeukhxMWx0BOXPKzg9tbcBlbWVVtimWrVSXXSlXlBdtbUi/wcHNOIMgoG4YNxxagvn1pnq86kCeydIXJ5BVFWeqXzGLHbBytoGzI6DAV7tgdS3LdVbr6kH6ZIRSDNcKF8NcVY94ppHrcsh4g3uI9WXDM7QvvPmGadmQ+IHbYPI+ImZr5ooZ80wFa5jduwZJSyxQyHwVfAky3xNNMteytt/wqAcIwPdRaP7VyXu9xqfPrXWw57MAnrIRpXFCJxlnRe1MFnc/Gu4dGPtaDnPvH1z1/o+J4wjAnTh++UZ4m0DQxyvb+WHu4KJ1BHWcfII6Jl9JHYHQl5fH30QRj94dwAc95XVgDgSBIBChZ7nWlauXLo6p2C07FSzJbEl+KsZ9JQZzUGpJomWb7518MqGnkI44pemUJjGM0/FpPj6BFHWWiKkPR8I40o+Mf+NN+ldhfmwWHHFP3Sw4k6CEeePiukEABfK2kLUX+WIYBOfgJjj75/ITJkIyjv33hebCf/Nq3v0BWGafGDQKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4295f686c3349310e6467f65e4013119"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>4e95f686c3349310e6467f65e4013117</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+        <ui_id>f795a96a-e72a-4765-bd1f-ad06691b6be3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZVLW9q+ISokJBYkQLxQFDnOpLXkJMYXoFv133fiOGkFiC0PSIs2T/Fc7HPGc8YPW8JzMicjyMNoFk1YEiVJHIbxdBRlkySL4jyhABEJSEVLwEgFrFY5rp+psI1huzWKr1aghswqBZXZ7dCbcy0F3dz7ILSwNRc5+sn84TEgkircz4Ai8+0b17GABM1AYOhNh+gtQrORzTqvmS0RV8o746XPXHjP4GKBHkxq4ERhQODVQJUDAimo0BCQklY5NbXakLlRFg0KaH5diU0fseaVaYmuQcj2r6Svmv9GDKOwySgAOTJfjn6Z+lK15mJBDb3FM5ixqq9czRnotjo5FNQKc3ZoawOupeF11aYYmokuuxa2rK7a2pB+g4ObsRpBgGwYNxxagsXtun656UCe88oVx5MVNaOiX1GDHZBZ08DZEhDgql1SKXm1SqWqn7lLRijlcCVwMSxE/YJnar6qhpQ1uIdYXzo8R/vCme+p4g2JX7gNJu8Cojf6TFCt91SwhumTbZC0xDyF1FXBlSB1PdEkM8WlOcWjnsED3wW++bPxZ73GZvvWOthzL4DXNE6SMEqmKaOltDoNux8FTxa0eS+HM+cf3PT+r4njCMCdOO5cI3xMwOvjne3yMHdw1Tq8OsbfoI7pT1KHJ/Tj5fE3UYTxpwP4oKecDvSBIBAEInQsV6q2cmnDMMm3y04FSzJfdhK4uBvcWilrZZYkWLZbOH88GydFPI1ZkoxmSRTCZDQ5KSZjGKHUopPMhSNnnOpHxn/wLP3DSL82EY64rW4inHMQuf7g+rpxACVSN5C21/lmJHjn4N47+0fzG+ZCNAnd94Omw3/zdj7+AewOVFo6CgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4e95f686c3349310e6467f65e4013117"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 11:08:52</sys_created_on>
+        <sys_id>5d1e3a86c3749310e6467f65e401310b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>0d677f40-7caa-43ee-9ac7-797560195c80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K5XPbeQkbbftbUWFtBILEqy4sGzk2JPWkvOBP4Bu1P++k8RJK0AsHJAWbU7xjGf85nne+KYmUpAVmYKg4TKc8ziM44jSaDEN03mchpGIGUBIxqRgOeBODbzUAtf3TLnGUNdWy80GdMCd1lDY/R69QppKsd2134QWvpVKoJ+sbm7HpGIa81nQZFU/cb0VkGIpKNx62SN6itDuqmYtSu5yxJXI3njmI9feM/q2Rg8GNXBCOibwaKEQgEAypgyMSc4KwWypd2RltUODBiYuCrUbdmxlYbtCt6Cq7i9nj0b+RgxT2kRkgDVyT8ewTDxVnTlbM8uu8AxunR6YKyUH07EjIGNO2ZNjW7fhorKyLLoQy1LVR5fK5cV5xw0ZEhzdjDMIAqqm4qaGrsDsals+XPYgT2XRkuOLVSVnalgxix2QOtvAqQkoaNnOWVXJYpNUuryXbTBCyYONwkWQqfIBzzRyUwSMN7gD5JcFp2hft+ZrpmVTxHdMg8H7MTE7c6KYMYdSkMPkzjVIusJ8CUnLQktB0vZEE8y1rOxXPOoePPD92Dd/Onut1/jy0FpHOQ8CeEyiOKZhvEg4yytnEtr/aLhzYOxzOZy0/tHl4H+fON4AuBfHj7YRXi7A6+OZ7ew4dnTeObw6Zh+gjsVnUocv6NPL42+ioNGrA/iop1odmCNBMJkYl+dM7346SmNR15BmYo7JJsvZfDGZzoBOljxdTqJZJiCiUca+8OAQtt//ahf4qhgLAjmSpZb23en6uJdepH8T5PvmwBvuqJ8DpxKUMC9cWj8EIEd2LCTdJT4ZBN45uvbO4an8gGkQzmn7faKZ8N+8mLd/AIfmy70wCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5d1e3a86c3749310e6467f65e401310b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>655ff1bb-973f-49fb-8025-2be9f8c5792a</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:43:30</sys_created_on>
+        <sys_id>b5487acac3349310e6467f65e40131ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:43:30</sys_updated_on>
+        <ui_id>baecddfa-719e-46c7-8572-d18ed2d66123</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZXUJZS+ISq0K3GRYMULRZFrT1pLzgVfgG7Vf9+J46QVILY8IC3aPMVzsc8Zzxnfb4gUZErGIOLkJEk5TSgdxfFoMk4WKV0kI0EZQEIiUrICMFIDr7TA9RNTrjFsNlbL5RL0kDutobTbLXqFNLVi67sQhBa+kkqgn0zvHyJSM437WdBkunnlOhSQYgtQGHrTIXqN0K7rZi0q7grElcnOeBEyZ8Ez+DlDDyY1cJI4IvBioRSAQHKmDESkYKVgttJrMrXaoUEDE9elWvcRK1nalugKVN3+FezFyN+IYRw3GTkgRx7K0S+zUKrWnM+YZbd4BrdO95WrJAfTVkdAzpyyZ/u2NuC6trIq2xTLFqrLrpQryqu2NqTfYO9mnEEQUDeMGw4twfx2VT3fdCDPZemLE8iqijPVr5jFDlg428DZEFDgq12wupblMqt19SR9MkIphkuFi2Guqmc808hlOWS8wT3E+rLhOdpn3nzHtGxIXOI2mLyNiFmbM8WM2VHBGmaPrkHSEgsUMl8FX4LM90STzLWs7Ske9QQB+DYKzb84+qjX+Mmutfb23AngJRtRGid0knFW1M5kcfej4dGBsW/lcOb9g5ve/zlxHAC4E8cv3wjvEwj6eGO72M8dXLWOoI6jL1DH5DupIxD69vL4myji0YcDeK+nvA7MniAQBCL0LJe6cvXcxTEVm3mngjmZzsmPylhQg0uGnQElwyLOSTRv9/ABFFJ6nE5GnNLxCU1iSMfpcZ4ewRi1lhxzH46kcawfGP/Ou/QvQ/3cTDjgvrqZcC5BCfPOBXYDAQrkbiFrL/TVUAjOwV1w9s/mF0yGJI39943mw3/zej78AY/+ZiM8CgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b5487acac3349310e6467f65e40131ed"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Analyze Campus Request with Gemini">285b7642c3749310e6467f65e4013125</action_type>
+        <action_type_parent display_value="Analyze Campus Request with Gemini">4329364ac3349310e6467f65e4013157</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>285b7642c3749310e6467f65e4013125</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 11:08:52</sys_created_on>
+        <sys_id>d51e3a86c3749310e6467f65e401310a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>ebfd6916-9568-45e0-9cb9-25fde202fa7c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TyW7bMBT8lYJnSZAsWYtvRYwABdoG6JJLEAhP1JNNgKIUikriGv73Pmqx26QInLanojfyrTNDzs2eiZKtGEbLIomjBQ+TKAsDH+MoTqp4iZEfhMGiYA5TUCNVdttGm7zEjmvRGtEoSt2D7G1uvzdabDaoPd5rjcp4z6oPB6ovRddK2F2/so1vhSwpz1Y3tw5rQRMig5qt9k9S51KSUKCk0s923Zv1T5xeoGt27ZAi1Goz3d/Po+Zgo0sLLXAYPhpUJRKmCmSHDqtBlWAavTtGNEJ5peQpsBXK0DSas0XZjqcaHjvxjTanvu/bngqJMccxe7zmk7pjuFqDAQLVc9PrqZRvG8GxG7UqsYJemosfY2PB1ch3aDFQyLm7kX2tPo7ysOOA+TEp0ncEAltL2rKYKFWk8sOnGeWlUIM+U1I2HOTxBoZULHpj8exZL748EXyMPJMcJda0Ma+hbSmSt7q5F8MWAl17G0kXr5LNg31PsVEecMvQo8cA75Li6yF8DVpYuh9oDDXbdV+VuOvxnf1WkCwrPypit6iWiRsVQehmfshdTKK0KJOsjMKYHRzW7boLCV13EopeKL/rLc1RtkmgfNTYtgx/7C2BusdJi4MzGTT0X/rNYXT6seda89Wm/DM7nkFgtuMvjfj7Flz8t+C/ZcE0gwDiKnNjPwY38gHdjBepG3MMF2m6RA7JX7Tg7XdUEbEjJQcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d51e3a86c3749310e6467f65e401310a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=7995b686c3349310e6467f65e40131ad"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=7995b686c3349310e6467f65e40131ad^sys_idNOT IN0695f686c3349310e6467f65e4013100,4295f686c3349310e6467f65e4013109,8a95f686c3349310e6467f65e4013103,8a95f686c3349310e6467f65e4013105,8e95f686c3349310e6467f65e4013101,ca95f686c3349310e6467f65e4013107"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a1957686c3349310e6467f65e40131cf</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>0695f686c3349310e6467f65e4013100</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6d95b686c3349310e6467f65e401312b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>4295f686c3349310e6467f65e4013109</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>4fdc74c4-4b15-494c-aad5-016b02f71649</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZUW/iOBD+K6eoj5QLLRTKW9UeUk/bIh3svlyqyNgOeNc4Wduh7SL++45jxyRAV9cu1e5JkSqUzNjOzHyfv4mbdZDmOsu1mqZXSrG5CIb/PrQCJowNrteBQEsaDIM4VhrpXMVx0ApWiOfGuI6CFZWKpSIKhlHQaYdR0IoCnC4zTp/Gs88Ua/CsjYlQe3WCV+VFMekzWqE2R2LenmjJxLxY4WRV+KJgs4G7JVUKzd84f7Mb0AQv6BLZNUY8fbyhJm8qh6Obq+vp7fh+Mr2afpzU4o6CW6HpnEqXH6Htk4RRTuIEYaqVHTxh5jF3KBsZYzFtHUVRkLPpc0Y/oBnl5nZofsr1IrMi/EiKSJwK/uxHJIgr6v0LJrR3eatd2dvZzqKEJijnOi7w2p/NaxFdm1RLF8IaUI2plKmMLUX8QC3z7cAlEgTpVL4UdyqJDajwdSrznmJOxVwvvLMbmt8N/NUwh7pugXXmn62+W/GoxVf1NV9V+zuX7TuX/+zH5Q89AAaBH+yN9omGzP9T9V9Vhqsi7T8mhdIcvxg5+yjY15zekm3SiCSz/gyfXpKL/mn3ckBOBwMSng7IBT4nvUE3oWQH8DqTnMiVQ3AaF6UxqunH7AhLOZZyuqRCx0uUZcCcOJPpilXhAtlqzzmY2glgEZMCjLYtRxsyRe0tRp+QZGhWIJC9RVZEzvkhVqf1/F6xnS96O4RSFELk7Bsy8Y9SuUSWJ39PxvcwBPoKYSrj6PlT016a9tK0l6a9NO2laS9HbC94wTiRVFTPNUZswZUhCfeaSmBbUGz+gmiQrjFUkIEpTlth1gHqgN+QBkTGn5L2GxtYFJYs04aRK7AUVSuN8MRNqxBbKRD/wMQXO6USPhzRcnZjFzWhwQDmoyoYwveCZcQuU3qubeb1OuhDi+0nXuAUDDutgD5pKgglPge/S7zFkGQMHPEGwwoby4LyzF4Bwop9g2d3QzMjoZAodrXyt7GrozUnN8BRkNoc61zSskYpw1TZEtmbcWZAsm5tOOxGpjxfinubvYHIKkkFIme52cMuVxAJzUzeJhGXVTJZpI//lKGOmChK5Jw8xYj7O6RBzGe5NoEarNWzuuZIqW00kHL8NTdTbCTuYbFNZHOQP5uWZ7XrY68ktm1bvxmvVRlUjdY+1F1W3/nM90qhDyy4l7pj9tm7MDtsuP1Wbj/sULmm5Y1gN4L9m5O6Ed9GfP8HPH1woIZJ/wz10Flv1jk/Czvh7KJDEVyc9wcd3O9eVkD/yxDVHaq2yNe+Fzjw7cv+Dvjj0lhKlMHp6PAPjgm/w+/6iJQ4LvJOWqolr4uNL3r1QAn2+lES/C8dIosG9NbjY/Aer7xUmAeQytepzr5GFiq6K3ovvVeUe4GQftgZ9DE+v6BmL/R6vfNZvxsi0g0JIbiyF7ZB7EXl9sAsTTlFYmcTTCGuP0cmo/feCEfs1sfeBonL/7A8lt5fr5EvvqCuHMt9fTAz/7yeGttt+UXVOJ6BHQxXTY+p/GK20da2+Q5ncWytmx0AAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">25957686c3349310e6467f65e40131d5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>8a95f686c3349310e6467f65e4013103</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V32vbMBD+V4KejfGPJqx5KymFQrdCE/qyFXOW5URMljRJTpqF/O87WXYSuoQRtse9Wd/p7r7vdB/eEdU63Tq7UHfW8qUk069vEeHSY/i9IxIaRqaEKllxx5UsOiAiaxCtD7xgATZ6XIzmrdbKOAxV3GoB29fLN+iKi8qwvpsGgzUdM2S6+xDiFRaoE6jTW5rSPJvkWZJkn27ScpKXaVblwCDHggJKJvDqbKA5euqQ6CJ/t9Uet85wuezPT32V+QAqU3lWaRIR9u6YrBjyqUFYFpEGZAVOme0BMQyqZymOwIpLh+Ww0IoJHb4aeLf8J7bOxmOfUjMUS1kIHo5FP8MA1/fgAEm11LWmv0pXilNmw5gqVkMr3OwUCxeetRcdUhyUYshWom3klzAbcigwPBkirUUSTHvNXkSvqJ6v1OZlYPnAZTefPigUBXE4gcMplvj01j8rE6zBQkUDWuNsC23UmnfJyKWJlwIPcS3UBpv6PYyBeuIxjhjiB8TvO/gVDPcqPmMZTA40S7CcFt3OYjkcEyP7iNitnQmw9igSp1v8aD3FILkXV4T5+BRquHZ32HnNeh376HcLnGz/btdxXve0YgqOLXEnCof7st9/a5Mkx6TCXjLH9QWu884tjOtxmozPe+dmcs47Z1xzpWGyPxjGv9HVfkmS5L9h/tow3BZhzXttXfN/6Jc3b47Q8zBryi1SW3jscfiz+MAW14zTU2ijzHcv6ojtfwGYAMHIowYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a9957686c3349310e6467f65e40131da</block>
+        <comment/>
+        <connected_to>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>8a95f686c3349310e6467f65e4013105</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>655ff1bb-973f-49fb-8025-2be9f8c5792a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7bMAz9lUBnw7CdtdhyK1IUG9CuQFv0shUGLdOxMFnyJDlpFuTfR1m2E3Tdim497mY9iuR7FB+8Y7pzbefsnT6zVqwUW3x5iJhQHqPvHVPQIFswrlUpnNAq74GIrUF2PnBDBXD2UVuHcnYFQjlUoLi/UgrbStjev3yT10KWBofuLRjq4dCwxe5JSJRUqEqgSj/wlM+z03mWJNn7d2lxOi/SrJwDQkYFJRQo6epypD277JHot3rctvW4dUao1XC+HKrcjqA2pWeVJhHDR6JfIvGpQFqMWAOqBKfNdkIMQnmt5AGoSTOVo0I1yjZ8NfBoxQ9qnZ2c+JQKSSzHEJyO+TDLAFfn4IBIddx1ZrjKay042jCmEivopFseY+HCdetFhxQHhRyztewa9TnMhk0FxqcjpLNEAluv2YsYFFW3td7cjCwvhOrnMwSl5iCnEziaYkErYP2zosSGCuUNtC3NNm+NXos+mbg08UrSIa6k3lBTv5cxcE88phFDfEH4eQ/fgxFexRWVoeRAswAreN7vMJWjMSHbR8xu7VKCtQeRNN38e+cpBsmDuDzMx6dwI1p3Rp3XOOjYR79a4sgNu13PeT3Qijk4XNFO5I72Zb//2iXJvKx7C5D0P5jl7wu9qZfS57z0jIteaaDsBQP5N3u1f5Ik+W+gfzaQsHlY+0Fb3/wN/fPgzRJ6TrPmwhK1O499Gv88PrClNRP8GNpo882LOmD7n7z2/DTDBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">61957686c3349310e6467f65e40131d2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <flow_variables_assigned>category_text</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>8e95f686c3349310e6467f65e4013101</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>90aeb111-7b45-4e84-a83e-bc761c5637c8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnW5Aiv+pb4CBAgLYBGjeXIhDW5EomSlEKH05cwf/epSnZQYoCOfbgmzj7mhlyoY413rXe2XVzba2sNFv+fBoxqQNG3x2Tgi3ZTORpiRx4Xqaf8yzF2WQ2L2dTnKRZnmUzNmIaaqRMDg6rxuwLh6+O4B0oH/Cuc0ZWFZqEe2NQu2TIPBwoTUjbKtg/fiybb6USBEeyLRia7dCwZfcu9FHyCjaoKHXVT/m0juz/Icrt2wBbIqmr/vylb/EwgI0RgVI2YlSEWiBxKUFZHLEatABHDU+IQRD3Wp2BrdSOulGfLao2ftXwauVvmrxI0zTUlEhKOcbo6Vj0Zka4vAEHRMpz502fyreN5GijRwJL8Mqt3mIx4b51stGxxMFGDdWN8rX+Fq1hpwbD3RHiLZHANogOKnpJ5cO2efk+sLyV+uhPH1QNB3U6gSMXN94FPh3zcv3O8Ij8ZTkqrGliUUPbElK0ptnJ4xQiXSeVokNSquaF2IXHngAPChO6DEhuCb85wo9gZJD7ldpQcRj3Q8tnj3fhOc3TNM+4WIynV+ViPBF8MQZ6UWM+n+TZBHmaTkt2GDG7tysF1p6Nohsqnn2QGW3rDSqix6GEG9m6ayK1w96Lw1PYocjnspCXhbws5H+wkAK5tMRzHUjdDf/KENjTA5X8LfTSmF9B4Rk7/AExQt/mdQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e1957686c3349310e6467f65e40131dd</block>
+        <comment/>
+        <connected_to>f17e225b-222d-41b4-8868-5a0b9f8c3cbe</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>cf2fce03-dd76-4dfb-a092-a963df004917</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>ca95f686c3349310e6467f65e4013107</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:52</sys_updated_on>
+        <ui_id>43fcda05-d965-417d-92e6-d844c8988e57</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7bMAz9lUBnw7CdtdhyK1IUGNCtQ1v0shUGLdOJMFnSJDlpFuTfR1l2EnTZhm497mY9iuR7FB+8ZbrzpvPuXl84JxaKzT4/JkyogNH3lilokc0Y16oWXmhV9kDCViC7ELilAjj5JIFji8pP5iglhWvhjITNw+9v8aWQtcWhqwFLtT1aNts+C4maijQZNPk7nvNpcT4tsqx4+yavzqdVXtRTQCiooIQKJV2dj3Qn1z2S/FKH35iAO2+FWgzn66HK3QhqWwdWeZYwfPKoaiQ+DUiHCWtB1eC13ewRi1DfKHkAlkJ5KkeFlihN/GrhyYnv1Lo4OwspDZJYjjG4P5bDHCPcXIIHItVx39nhKl9qwdHFMdXYQCf9/BiLF25MEB1TPFRyzNaya9XHOBu2LzA+GyGdIxJoguYgYlDU3C31+nZkeSVUP58hKDUHuT+BpylW9PwuPCvKfgHKFoyh2ZbG6pXok4lLmy4kHdJG6jU1DfuYAg/EUxoxpFeEX/bwA1gRVHygMpQcaVbgBC/73aVyNCZku4S5jZtLcO4gkqZbfusCxSh5EFfG+YQUboXxF9R5hYOOXfKzFY5csN32nFcDrZSDxwXtROlpX3a7L12WTWszrn/JT5rk74q8qofyUx464Z4XGqf4g3HCW73YN1mW/TfOPxtHuDKu+6Ctb/6KvnkMJok997PmwhG1+4C9H/80IbChNRP8GFpr+zWIOmC7H79XztSzBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7995b686c3349310e6467f65e40131ad"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=7995b686c3349310e6467f65e40131ad^sys_idNOT IN3d95b686c3349310e6467f65e40131f5"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=70031cd8-52f8-4dc8-a646-c74314ec005f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>category_text</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Category Text</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Campus Request AI Triage &amp; Routing">7995b686c3349310e6467f65e40131ad</model>
+        <model_id>7995b686c3349310e6467f65e40131ad</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_7995b686c3349310e6467f65e40131ad</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>3d95b686c3349310e6467f65e40131f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>category_text</element>
+        <help/>
+        <hint/>
+        <label>Category Text</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_7995b686c3349310e6467f65e40131ad</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>4a95b686c3349310e6467f65e40131fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_7995b686c3349310e6467f65e40131ad"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7995b686c3349310e6467f65e40131ad</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>7d95b686c3349310e6467f65e40131cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7995b686c3349310e6467f65e40131ad</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:46</sys_created_on>
+        <sys_id>fd95b686c3349310e6467f65e40131e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 10:31:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7995b686c3349310e6467f65e40131ad"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7995b686c3349310e6467f65e40131ad"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>55a6ee0ac3b09310e6467f65e4013110</sys_id>
+        <latest_snapshot>7995b686c3349310e6467f65e40131ad</latest_snapshot>
+        <compiler_build>glide-brazil-08-25-2026__patch2-10-22-2026_11-03-2026_2245.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=55a6ee0ac3b09310e6467f65e4013110^sys_idNOT IN5695f686c3349310e6467f65e401313a"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"5695f686c3349310e6467f65e401313a","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>55a6ee0ac3b09310e6467f65e4013110</plan_id>
+        <snapshot>1ac34f42c3b49310e6467f65e4013111</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 10:31:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5695f686c3349310e6467f65e401313a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 11:08:53</sys_updated_on>
+        <trigger display_value="">291e3a86c3749310e6467f65e401319d</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=55a6ee0ac3b09310e6467f65e4013110"/>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="INSERT_OR_UPDATE">
+        <name>short_desc</name>
+        <rest_message_function display_value="Analyze Request">8dc42646c3b09310e6467f65e4013176</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:21:16</sys_created_on>
+        <sys_id>4175ea86c3b09310e6467f65e40131de</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>short_desc</sys_name>
+        <sys_package display_value="Campus Service Desk" source="x_2330138_campus_0">03829bf1c3b81310e6467f65e4013133</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Service Desk">03829bf1c3b81310e6467f65e4013133</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_4175ea86c3b09310e6467f65e40131de</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 09:22:08</sys_updated_on>
+        <type>string</type>
+        <value>Hostel Wi-Fi down</value>
+    </sys_rest_message_fn_parameters>
+</record_update>
