@@ -56,9 +56,34 @@ Students and staff submit campus issues through a self-service Record Producer. 
 
 ## Screenshots
 
-<!-- Add your screenshots to a /screenshots folder in your repo and update the paths below -->
-- **Flow Designer Execution:** `![Flow Execution](screenshots/flow-execution.png)`
-- **AI-Enriched Ticket (`CMP0001001`):** `![Ticket Form](screenshots/ticket-ai-triage.png)`
+## Screenshots
+
+### 1. Application Architecture (ServiceNow Studio)
+![Campus Service Desk Studio Overview]<img width="959" height="481" alt="sn1" src="https://github.com/user-attachments/assets/3ac167c3-2324-42bd-be9e-c51170b4a611" />
+
+
+### 2. Automated Routing & Gemini AI Flow
+![Flow Designer Canvas]<img width="955" height="449" alt="sn2" src="https://github.com/user-attachments/assets/e30a35d7-670e-4a3a-9837-ca6803bb2e04" />
+
+
+### 3. Self-Service Record Producer (Service Portal)
+![Submit a Campus Request Form]<img width="956" height="455" alt="s7" src="https://github.com/user-attachments/assets/07df185d-61eb-4260-a8f1-ba05cd54f0cb" />
+
+
+### 4. Live AI Triage & Automatic Routing Examples
+**Placement Cell Request (`CMP0001005`)**
+![Placement Cell AI Triage Result]<img width="956" height="452" alt="s10" src="https://github.com/user-attachments/assets/93ae7a42-52e3-4bc9-afbb-fbba38aea566" />
+
+
+**Hostel Maintenance Request with Attachment (`CMP0001002`)**
+![Hostel Maintenance AI Triage Result]<img width="958" height="449" alt="s6" src="https://github.com/user-attachments/assets/4dfe3952-0e20-4392-b48f-b4bf79792d14" />
+
+
+### 5. End-User Ticket Tracking (Service Portal)
+![Service Portal My Request View]<img width="958" height="416" alt="s8" src="https://github.com/user-attachments/assets/53719683-910f-4c5c-9836-54dc82574533" />
+
+
+
 
 ## Author
 
